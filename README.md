@@ -1,2 +1,2 @@
 # UCQ_STKC
-University of Chongqing, shuangtoukechai, PLC program
+重庆大学双头可拆
